@@ -1,0 +1,13 @@
+# Ignora as planilhas geradas pelo robô
+data/output/*.xlsx
+
+# Ignora os arquivos de cache e compilação do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignora ambientes virtuais (caso você crie um no futuro)
+venv/
+env/
+.venv/
