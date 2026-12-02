@@ -14,6 +14,12 @@ BUSCAR_APENAS_HOJE = False
 # Limite máximo de registros requisitados por página (evita erro HTTP 400).
 TAMANHO_LOTE = 50 
 
+# Limites de espera e retentativas para lidar com lentidão na API do PNCP.
+TIMEOUT_LISTAGEM = 60
+TIMEOUT_DETALHE = 25
+MAX_TENTATIVAS = 5
+PAUSA_RETRY_BASE = 5
+
 # Estados brasileiros que serão mapeados pelo algoritmo.
 ESTADOS_ALVO = [
     "AC", "AL", "AP", "AM", "BA", "CE", "DF", "ES", "GO", "MA", "MT", "MS", "MG", 
