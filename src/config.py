@@ -4,9 +4,9 @@
 # Define a variável booleana que desativa a busca pelo mês completo.
 BUSCAR_MES_TODO = False
 # Define a variável booleana que desativa a busca dos últimos 7 dias úteis.
-BUSCAR_ULTIMOS_7_DIAS = False
+BUSCAR_ULTIMOS_7_DIAS = True
 # Define a variável booleana que ativa a busca exclusivamente para a data corrente (hoje).
-BUSCAR_APENAS_HOJE = True
+BUSCAR_APENAS_HOJE = False
 
 # ==============================================================================
 # CONFIGURAÇÕES DA API E REQUISIÇÕES
